@@ -1,5 +1,5 @@
-import type { HistoryEntry } from "./quiz-session";
 import type { Question, PresentedQuestion } from "../../src/types";
+import type { HistoryEntry } from "./quiz-session";
 
 const entities: Record<string, string> = { "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" };
 const choiceClasses = {

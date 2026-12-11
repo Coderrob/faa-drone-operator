@@ -83,6 +83,8 @@ describe("history", () => {
       const path = join(directory, "history.json");
       await writeFile(path, '{"version":2,"sessions":[]}');
       await expect(readHistory(path)).rejects.toThrow(/unsupported/);
+      await writeFile(path, "null");
+      await expect(readHistory(path)).rejects.toThrow(/unsupported/);
       const source = history(false, "invalid");
       expect(remediationIds(source)).toEqual(new Set(["Q"]));
       expect(dueQuestionIds(source, new Date())).toEqual(new Set());

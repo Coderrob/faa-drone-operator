@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { areaScores, reviewHtml, scoreSummary } from "./quiz-results";
-import type { SessionState } from "./quiz-session";
 import type { PresentedQuestion, Question } from "../../src/types";
+import type { SessionState } from "./quiz-session";
 
 const question = {
   id: "q1",
