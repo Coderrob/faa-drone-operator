@@ -1,5 +1,5 @@
-import type { HistoryEntry, SessionState } from "./quiz-session";
 import type { Question } from "../../src/types";
+import type { HistoryEntry, SessionState } from "./quiz-session";
 
 /** Tests optional filters.
  * @param question - Candidate question.

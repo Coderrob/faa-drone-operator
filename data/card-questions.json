@@ -17,7 +17,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "Less than 55 pounds at takeoff, including everything onboard or attached. An aircraft at exactly 55 pounds is not “less than 55.” Other applicability conditions still must be checked. This assesses Applicability of Part 107.",
-        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations-1525 and EX-ADM-01.",
+        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -66,7 +66,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "The unmanned aircraft is the flying device; the system includes the aircraft and associated elements needed for safe and efficient operation, such as the control station and command link. This assesses Definitions used in Part 107.",
-        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations-1525 and EX-ADM-01.",
+        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -114,8 +114,8 @@
                         "Report serious injury only to local police; no FAA report is required."
                     ],
         "correctIndex":  0,
-        "explanation":  "Report to the FAA within 10 calendar days when the operation causes serious injury, loss of consciousness, or at least $500 damage to property other than the sUAS. Use the FAA\u0027s current reporting channel and preserve the facts. This assesses Accident reporting.",
-        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations-1525 and EX-ADM-01.",
+        "explanation":  "Report to the FAA within 10 calendar days when the operation causes serious injury, loss of consciousness, or damage to property other than the sUAS whose repair cost (or fair market value, if a total loss) exceeds $500. Use the FAA\u0027s current reporting channel and preserve the facts. This assesses Accident reporting.",
+        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -164,7 +164,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "Required records/documents and the small UAS for inspection or testing; the pilot may also have to demonstrate regulatory compliance. This assesses Inspection testing and compliance demonstration.",
-        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations-1525 and EX-ADM-01.",
+        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -573,13 +573,13 @@
         "critical":  false,
         "prompt":  "What must VLOS allow the crew to determine?",
         "choices":  [
-                        "Location, attitude, altitude, direction of flight, and whether the aircraft endangers life or property.",
+                        "Location, attitude, altitude, direction of flight, other air traffic or hazards, and whether the aircraft endangers life or property.",
                         "Only location and altitude; telemetry may supply attitude and direction.",
                         "Registration marking, Remote ID serial number, and remaining battery percentage.",
                         "Location and direction only while the aircraft is more than 400 ft from the pilot."
                     ],
         "correctIndex":  0,
-        "explanation":  "The aircraft\u0027s location, attitude, altitude, direction of flight, and whether it endangers life or property, with unaided vision except corrective lenses. This assesses VLOS operations.",
+        "explanation":  "The aircraft\u0027s location, attitude, altitude, and direction of flight; other air traffic or hazards in the airspace; and whether it endangers life or property, with unaided vision except corrective lenses. This assesses VLOS operations.",
         "remediation":  "Review docs/07-domain-knowledge-handbook.md#5-visual-line-of-sight-and-human-performance and EX-ADM-01.",
         "citations":  [
                           {
@@ -940,8 +940,8 @@
                               "locator":  "UA.I.B.K26, page 4; Part 107; AC 107-2"
                           },
                           {
-                              "label":  "14 CFR 107.205",
-                              "url":  "https://www.ecfr.gov/current/title-14/section-107.205",
+                              "label":  "14 CFR 107.25",
+                              "url":  "https://www.ecfr.gov/current/title-14/section-107.25",
                               "locator":  "Controlling section for REG-21"
                           },
                           {
@@ -1332,10 +1332,10 @@
     {
         "id":  "CARD-REG-31",
         "sourceCardId":  "REG-31",
-        "acsCode":  "UA.I.F.K3",
+        "acsCode":  "UA.I.F.K2",
         "area":  "I",
         "task":  "F",
-        "topic":  "Aeronautical research operations",
+        "topic":  "Alternative Remote ID",
         "difficulty":  2,
         "critical":  false,
         "prompt":  "When can a non-Remote-ID aircraft operate in a FRIA?",
@@ -1346,13 +1346,13 @@
                         "Only recreationally; Part 107 operation of a non-RID aircraft is never allowed in a FRIA."
                     ],
         "correctIndex":  0,
-        "explanation":  "Only within the FRIA\u0027s geographic boundaries and VLOS, while satisfying all other applicable rules. A FRIA is not general permission for Part 107 activity. This assesses Aeronautical research operations.",
+        "explanation":  "Only within the FRIA\u0027s geographic boundaries and VLOS, while satisfying all other applicable rules. A FRIA is not general permission for Part 107 activity. This assesses Alternative Remote ID.",
         "remediation":  "Review docs/07-domain-knowledge-handbook.md#8-remote-id-operational-knowledge and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
                               "url":  "https://www.faa.gov/sites/faa.gov/files/training_testing/testing/acs/uas_acs.pdf",
-                              "locator":  "UA.I.F.K3, page 8; Part 89"
+                              "locator":  "UA.I.F.K2, page 8; Part 89"
                           },
                           {
                               "label":  "14 CFR 89.115",
@@ -2372,7 +2372,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "Performance changes with configuration, temperature, altitude, wind, battery health, and loading. One anecdotal flight does not establish safe limits. This assesses Use of performance data for calculations.",
-        "remediation":  "Review docs/02-acs-study-guide.md#iv-loading-and-performance-711 and EX-PERF-01|EX-WX-03.",
+        "remediation":  "Review docs/02-acs-study-guide.md#iv-loading-and-performance and EX-PERF-01|EX-WX-03.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -3464,7 +3464,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "It can support denial, suspension or revocation and enforcement; never alter or knowingly make a fraudulent statement in required aviation records. This assesses Falsification reproduction or alteration ramifications.",
-        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations-1525 and EX-ADM-01.",
+        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -3508,7 +3508,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "It may meet multiple category bases, but the remote PIC must identify and comply with the category used for that operation and its records, configuration and restrictions. This assesses Multiple-category sUAS.",
-        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations-1525 and EX-ADM-01.",
+        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -3552,7 +3552,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "The specific rule, category, waiver or authorization controls; retain required declarations/instructions/maintenance and approval evidence for its stated period and availability requirement. This assesses Record retention.",
-        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations-1525 and EX-ADM-01.",
+        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -3596,7 +3596,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "No. Previously manufactured status may affect available compliance paths, but the current operation must meet Part 89/107 or a valid authorization/exception. This assesses Previously manufactured sUAS.",
-        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations-1525 and EX-ADM-01.",
+        "remediation":  "Review docs/02-acs-study-guide.md#i-regulations and EX-ADM-01.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",
@@ -3984,13 +3984,13 @@
         "critical":  false,
         "prompt":  "Why do drug/alcohol offenses matter after certification?",
         "choices":  [
-                        "Specified offenses and required reports can affect certificate eligibility or support enforcement.",
-                        "They cease to matter once a Remote Pilot Certificate is issued and cannot require reporting.",
+                        "Specified drug/alcohol convictions and violations can support certificate denial, suspension or revocation.",
+                        "They cease to matter once a Remote Pilot Certificate is issued.",
                         "They affect only a driver license and have no relationship to aviation certification.",
                         "They require automatic permanent revocation for every alcohol-related traffic citation."
                     ],
         "correctIndex":  0,
-        "explanation":  "Specified offenses and required reports can affect certificate eligibility or enforcement; comply with current reporting and operating prohibitions. This assesses Alcohol or drug offenses.",
+        "explanation":  "Under §107.57, a drug conviction or a violation of the §91.17/§91.19/§107.27 alcohol-drug prohibitions can support denial, suspension or revocation. Part 107 adds no reporting duty; Part 61 holders separately report motor-vehicle actions under §61.15(e). This assesses Alcohol or drug offenses.",
         "remediation":  "Review docs/02-acs-study-guide.md#cd-certification-and-waivers--uaicd and EX-ADM-01.",
         "citations":  [
                           {
@@ -4741,7 +4741,7 @@
                     ],
         "correctIndex":  0,
         "explanation":  "ATC manages authorized airspace access/traffic services; the remote PIC retains responsibility for authorization compliance, VLOS, yielding and safety. This assesses ATC and the NAS.",
-        "remediation":  "Review docs/02-acs-study-guide.md#ii-airspace-and-requirements-1525 and EX-CHART-01|EX-CHART-02.",
+        "remediation":  "Review docs/02-acs-study-guide.md#ii-airspace-and-requirements and EX-CHART-01|EX-CHART-02.",
         "citations":  [
                           {
                               "label":  "FAA-S-ACS-10B",

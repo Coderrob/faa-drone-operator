@@ -39,6 +39,7 @@ jobs:
         shell: pwsh
         run: |
           $env:PART107_RELEASE_VALIDATE = '1'
+          ./tools/Build-QuestionBank.ps1 -Check
           ./validation/Test-AcsCoverage.ps1
           ./validation/Test-MockExams.ps1
           ./validation/Test-Content.ps1

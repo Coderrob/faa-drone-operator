@@ -27,8 +27,8 @@ as the control station and command link.
 **Q:** When and where is a qualifying Part 107 accident reported?
 
 **A:** Report to the FAA within 10 calendar days when the operation causes
-serious injury, loss of consciousness, or at least $500 damage to property other
-than the sUAS. Use the FAA's current reporting channel and preserve the facts.
+serious injury, loss of consciousness, or damage to property other than the sUAS
+whose repair cost (or fair market value, if a total loss) exceeds $500. Use the FAA's current reporting channel and preserve the facts.
 
 ### REG-04 · UA.I.A.K5
 
@@ -100,8 +100,9 @@ collision. All airspace and other rules remain applicable.
 
 **Q:** What must VLOS allow the crew to determine?
 
-**A:** The aircraft's location, attitude, altitude, direction of flight, and
-whether it endangers life or property, with unaided vision except corrective lenses.
+**A:** The aircraft's location, attitude, altitude, and direction of flight;
+other air traffic or hazards in the airspace; and whether it endangers life or
+property, with unaided vision except corrective lenses.
 
 ### REG-14 · UA.I.B.K11
 
@@ -226,7 +227,7 @@ emergency status; a module reports takeoff location/elevation instead.
 **A:** The pilot must maintain VLOS. The module serial must be correctly associated
 with the Part 107 aircraft's registration record.
 
-### REG-31 · UA.I.F.K3
+### REG-31 · UA.I.F.K2
 
 **Q:** When can a non-Remote-ID aircraft operate in a FRIA?
 

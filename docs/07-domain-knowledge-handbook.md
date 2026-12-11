@@ -227,8 +227,8 @@ Create aircraft/site-specific memory actions, then use a checklist when time per
   and isolate involved packs.
 
 The FAA accident report is due within 10 calendar days when the operation causes
-serious injury, loss of consciousness, or at least $500 damage to property other
-than the sUAS. Preserve objective records and do not delay emergency response to
+serious injury, loss of consciousness, or damage to property other than the sUAS
+whose repair cost (or fair market value, if a total loss) exceeds $500. Preserve objective records and do not delay emergency response to
 complete paperwork.
 
 ## 11. Common mission domains

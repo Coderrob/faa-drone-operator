@@ -5,7 +5,13 @@ Task, and knowledge element (for example, `UA.I.B.K10` means UAS, Area I,
 Task B, Knowledge element 10). Learn concepts by scenario, not as isolated
 numbers.
 
-## I. Regulations (15–25%)
+Area percentages are the scored-item weights in the PSI UAG Applicant Information
+Bulletin (effective September 29, 2025), which replaced the ACS percentage table.
+Regulations is now nearly half the test.
+
+## I. Regulations
+
+Test weight: 48% of scored items.
 
 ### A. General — UA.I.A
 
@@ -95,7 +101,9 @@ Know broadcast message concepts, product labeling, preflight confirmation that
 Remote ID is functioning, and what to do after an in-flight failure. ADS-B Out
 is not a substitute and is generally prohibited for Part 107 sUAS.
 
-## II. Airspace and requirements (15–25%)
+## II. Airspace and requirements
+
+Test weight: 20% of scored items.
 
 ### A. Classification — UA.II.A
 
@@ -120,7 +128,9 @@ plumes, balloons, lasers, precipitation static, wildlife, and night lighting.
 Learn navigation-light orientation well enough to infer another aircraft's
 direction at night.
 
-## III. Weather (11–16%)
+## III. Weather
+
+Test weight: 5% of scored items.
 
 ### A. Sources — UA.III.A
 
@@ -141,7 +151,9 @@ Operational habit: set conservative manufacturer- and mission-based limits for
 wind, gusts, temperature, precipitation, visibility, and battery reserve before
 launch. Legal minimums are not automatically safe limits.
 
-## IV. Loading and performance (7–11%)
+## IV. Loading and performance
+
+Test weight: 2% of scored items.
 
 Understand weight, center of gravity, balance, stability, and how payload or
 battery changes affect control, endurance, climb, braking distance, and recovery.
@@ -151,7 +163,9 @@ Common reasoning chain: more mass or adverse CG → altered stability/control an
 more power required → higher current/heat and shorter reserve → smaller safety
 margin, especially at high density altitude or in wind.
 
-## V. Operations (35–45%)
+## V. Operations
+
+Test weight: 25% of scored items.
 
 ### A–B. Communications and airports — UA.V.A–B
 

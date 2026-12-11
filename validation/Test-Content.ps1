@@ -3,7 +3,6 @@ $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $requiredFiles = @(
     'README.md',
-    'mkdocs.yml',
     'docs/index.md',
     'docs/development-standards.md',
     'docs/00-faa-source-content.md',

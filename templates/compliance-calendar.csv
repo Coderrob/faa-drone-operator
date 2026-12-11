@@ -2,6 +2,8 @@ Item,Applies to,Issued/completed date,Expiration/due date,Advance reminder,Ident
 Remote Pilot knowledge recency,Remote PIC,,,90 days,,,Not started,,
 Remote Pilot certificate,Remote PIC,,,,,,Not started,,Certificate does not itself expire; track card/replacement separately
 Aircraft registration,Each Part 107 aircraft,,,90 days,,,Not started,,Currently valid 3 years
+Registration information change,Each registrant,,,,,,Not started,,Update DroneZone within 14 days of a name/address/other registration change (14 CFR 48.115(b))
+Temporary Remote Pilot certificate,Remote PIC,,,30 days,,,Not started,,Valid 120 days; confirm permanent certificate received
 Remote ID inventory verification,Each registered/RID device,,,30 days,,,Not started,,Recheck after equipment or firmware change
 Airspace authorization,Mission/location,,,,,,Not started,,Use authorization-specific dates/conditions
 Part 107 waiver,Operation if needed,,,120 days,,,Not started,,Track provisions and expiration

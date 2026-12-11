@@ -13,7 +13,7 @@ Weather and lighting:
 Sequence of events (objective timeline):
 Injuries / loss of consciousness / medical treatment:
 Property damaged (exclude sUAS for §107.9 threshold calculation):
-Fair-market repair/replacement estimate and evidence:
+Repair cost (materials and labor) or, if a total loss, fair market value, with evidence (§107.9 threshold: more than $500):
 Aircraft damage:
 Emergency services / ATC / law enforcement contacts:
 Flight logs, photos, video, controller/app data preserved at:

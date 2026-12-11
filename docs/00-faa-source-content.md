@@ -35,7 +35,7 @@ FAA process presented on the page:
    and night operations.
 4. Complete Form 8710-13 in IACRA. Choose `Pilot`, then `Remote Pilot`, follow
    the prompts, enter the 17-digit exam ID when available, sign, and submit. The
-   result can take up to 48 hours to appear in IACRA.
+   result can take 48 hours or more to appear in IACRA.
 5. After the TSA security background check, use the FAA email instructions to
    print the temporary certificate.
 6. The FAA mails the permanent certificate after internal processing.
@@ -43,8 +43,9 @@ FAA process presented on the page:
 
 ### Existing Part 61 pilot content
 
-This route is available to a person who holds a Part 61 pilot certificate and
-has completed a flight review within the previous 24 calendar months:
+This route is available to a person who holds a Part 61 pilot certificate
+(other than a student pilot certificate) and has completed a flight review
+within the previous 24 calendar months:
 
 1. Create or use an FAASTeam account.
 2. Complete **ALC-451 Part 107 Small UAS Initial** online training.
@@ -116,9 +117,12 @@ The five tested Areas are:
 5. Operations: communications, airports, emergencies, decision-making,
    physiology, and maintenance/inspection.
 
-The UAG test contains 60 independent multiple-choice questions, permits two
-hours, and requires 70%. The ACS allocation is 15–25% Regulations, 15–25%
-Airspace, 11–16% Weather, 7–11% Loading/Performance, and 35–45% Operations.
+The UAG test contains 60 scored multiple-choice questions plus 5 unscored
+validation questions, permits 120 minutes, and requires 70% of scored items.
+The ACS percentage table is obsolete as of September 29, 2025; the PSI UAG
+Applicant Information Bulletin now allocates 48% Regulations, 20% Airspace, 5%
+Weather, 2% Loading/Performance, and 25% Operations. The ACS still defines the
+tested knowledge elements.
 
 At completion, the AKTR contains the score, test identifier, and ACS codes for
 incorrect answers. A passing AKTR is valid for an application for 24 calendar
