@@ -58,19 +58,25 @@ has no account system and does not send quiz responses to a project server.
 ## FAA knowledge-test blueprint
 
 The initial Unmanned Aircraft General - Small (UAG) knowledge test contains 60
-independent multiple-choice questions, allows two hours, and requires a score of
-70% or better.
+scored multiple-choice questions plus 5 unscored validation questions, allows
+120 minutes, and requires 70% of scored questions correct.
 
-| ACS area | FAA test range | Planning estimate out of 60 |
+Since September 29, 2025, the FAA has treated the percentage table in
+FAA-S-ACS-10B as obsolete. The current weights come from the
+[PSI UAG Applicant Information Bulletin](https://media.psiexams.com/faa/UAG_Information_Bulletin.pdf),
+based on a 2025 job task analysis:
+
+| ACS area | Share of scored items | Approximate count out of 60 |
 |---|---:|---:|
-| I. Regulations | 15-25% | 9-15 |
-| II. Airspace and requirements | 15-25% | 9-15 |
-| III. Weather | 11-16% | 7-10 |
-| IV. Loading and performance | 7-11% | 4-7 |
-| V. Operations | 35-45% | 21-27 |
+| I. Regulations | 48% | 29 |
+| II. Airspace and requirements | 20% | 12 |
+| III. Weather | 5% | 3 |
+| IV. Loading and performance | 2% | 1 |
+| V. Operations | 25% | 15 |
 
-The question counts are study-planning estimates; the FAA specifies percentage
-ranges rather than a fixed question count for each area.
+Counts are rounded planning estimates. The ACS still defines the knowledge
+elements; only its percentage table is superseded. Check the current PSI
+bulletin before testing.
 
 ## Run locally
 
@@ -91,8 +97,8 @@ npm run dev:cli -- --help
 
 See the [CLI guide](docs/08-study-cli.md) for every command and the
 [GitHub Pages guide](docs/13-github-pages.md) for deployment and base-path
-configuration. Contributor documentation is also organized through the root
-[`mkdocs.yml`](mkdocs.yml); see the [engineering standards](docs/development-standards.md).
+configuration. Contributors should also read the
+[engineering standards](docs/development-standards.md).
 
 ## Validate changes
 
@@ -108,6 +114,7 @@ The full content-release checks are also available directly on Windows:
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\validation\Test-Content.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File .\validation\Test-AcsCoverage.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\Build-QuestionBank.ps1 -Check
 $env:PART107_RELEASE_VALIDATE = '1'
 powershell -NoProfile -ExecutionPolicy Bypass -File .\validation\Test-MockExams.ps1
 npm run dev:cli -- validate --release

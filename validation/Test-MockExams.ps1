@@ -6,7 +6,8 @@ $errors=[System.Collections.Generic.List[string]]::new();$byId=@{};foreach($q in
 if($bank.Count-lt120){$errors.Add("Bank has $($bank.Count); need 120.")};if($forms.Count-ne2){$errors.Add("Need two forms.")}
 if($overrides.Count-ne$bank.Count-or@($overrides.id|Sort-Object -Unique).Count-ne$bank.Count){$errors.Add('Distractor overrides must map one-to-one to generated questions.')}
 foreach($override in $overrides){if($override.review.status-ne'approved'-or!$override.review.method-or!$override.review.date){$errors.Add("Incomplete review evidence for $($override.id)")}}
-$ranges=@{I=@(9,15);II=@(9,15);III=@(7,10);IV=@(4,7);V=@(21,27)}
+# Allowed counts out of 60 around the PSI UAG bulletin weights (I 48%, II 20%, III 5%, IV 2%, V 25%).
+$ranges=@{I=@(27,31);II=@(10,14);III=@(2,5);IV=@(1,3);V=@(13,17)}
 foreach($form in $forms){if($form.questionIds.Count-ne60){$errors.Add("Form $($form.id) not 60.")};if(@($form.questionIds|Sort-Object -Unique).Count-ne60){$errors.Add("Form $($form.id) has duplicates.")};if($form.status-ne'release-reviewed'){$errors.Add("Form $($form.id) is not release-reviewed.")};$counts=@{};foreach($id in $form.questionIds){if(!$byId.ContainsKey($id)){$errors.Add("Missing $id");continue};$q=$byId[$id];$counts[$q.area]=1+[int]$counts[$q.area];if($q.choices.Count-ne4-or@($q.choices|Sort-Object -Unique).Count-ne4){$errors.Add("Bad choices $id")};if(!$q.explanation-or$q.citations.Count-lt1){$errors.Add("Missing rationale/citation $id")}};foreach($a in $ranges.Keys){$n=[int]$counts[$a];if($n-lt$ranges[$a][0]-or$n-gt$ranges[$a][1]){$errors.Add("Form $($form.id) Area $a=$n outside range")}}}
 $unreviewed=@($bank|Where-Object distractorReview -ne 'approved')
 foreach($q in $bank){if($q.citations.Count-lt2-or@($q.citations|Where-Object label -ne 'FAA-S-ACS-10B').Count-lt1){$errors.Add("Missing rule/guidance citation for $($q.id)")}}

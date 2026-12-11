@@ -5,7 +5,8 @@
 ### First-time pilot
 
 Use this path unless you hold a pilot certificate issued under 14 CFR Part 61
-and completed a flight review within the preceding 24 calendar months.
+(other than a student pilot certificate) and completed a flight review within
+the preceding 24 calendar months.
 
 Eligibility for the Remote Pilot Certificate:
 
@@ -32,7 +33,7 @@ certificate eligibility.
   Bring acceptable government-issued photo identification.
 - [ ] Pass with 70% or better. Keep the Airman Knowledge Test Report (AKTR). A
   passing AKTR is valid for 24 calendar months for the certificate application.
-- [ ] Allow up to 48 hours for the test to appear in IACRA.
+- [ ] Allow at least 48 hours for the test to appear in IACRA; it can take longer.
 - [ ] In IACRA choose **Start New Application → Pilot → Remote Pilot**, complete
   FAA Form 8710-13, enter the 17-digit Knowledge Test Exam ID when prompted,
   sign electronically, and submit.
@@ -46,8 +47,9 @@ AKTR when retesting; an instructor endorsement is not required.
 
 ### Existing Part 61 certificate holder
 
-This alternate path requires a Part 61 pilot certificate and a flight review
-completed within the previous 24 calendar months.
+This alternate path requires a Part 61 pilot certificate other than a student
+pilot certificate and a flight review completed within the previous 24 calendar
+months.
 
 - [ ] Sign in or register at [FAASTeam](https://www.faasafety.gov/).
 - [ ] Complete **Part 107 Small UAS Initial (ALC-451)** online training.

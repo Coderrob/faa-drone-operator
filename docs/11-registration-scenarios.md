@@ -25,7 +25,8 @@ suffix or mismatched test record. Use IACRA/PSI support and preserve case detail
 
 **Facts:** Private pilot certificate; flight review completed 14 months ago.
 
-1. Verify the flight review remains within the preceding 24 calendar months.
+1. Verify the certificate is not a student pilot certificate and the flight
+   review remains within the preceding 24 calendar months.
 2. Complete FAASTeam ALC-451 and retain its certificate.
 3. Submit the IACRA Remote Pilot application using the training-course basis.
 4. Present application ID/FTN, government ID, Part 61 certificate, flight-review
@@ -86,8 +87,10 @@ ownership does not make the organization the remote PIC.
 ## Scenario 8 — Legal name or address changes
 
 Do not create a replacement identity. Follow the current FAA Airmen Certification
-and IACRA procedures for airman changes, and separately update DroneZone owner
-information where required. Check PSI identity alignment before any later test.
+and IACRA procedures for airman changes. Separately update DroneZone owner
+information within 14 days of any change to the registrant's name, address or
+other registration information (14 CFR 48.115(b)). The same 14-day window
+applies to cancelling a registration after sale, transfer, destruction or export. Check PSI identity alignment before any later test.
 Record effective date, confirmation and systems updated without storing sensitive ID.
 
 ## Scenario 9 — Foreign operator or foreign-registered aircraft
@@ -98,6 +101,15 @@ foreign-registered civil unmanned aircraft using RID requires the applicable NOI
 and Confirmation of Identification at the control station; filing does not create
 U.S. aircraft registration. Use FAA foreign-operator guidance and obtain qualified
 regulatory advice for the intended commercial operation.
+
+A different case is a person who is not a U.S. citizen or permanent resident
+and owns a drone that is not registered in another country. That person registers
+through FAA DroneZone like anyone else, but the FAA treats the certificate as a
+recognition of ownership, not a certificate of U.S. aircraft registration. Do
+not confuse that certificate with the Part 89 Notice of Identification, which
+applies only to aircraft already registered in a foreign country. Flying under
+Part 107 still requires a remote pilot certificate, or direct supervision by a
+certificated remote PIC who can immediately take control.
 
 ## Scenario 10 — Aircraft at or above 55 lb
 

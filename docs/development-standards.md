@@ -71,14 +71,6 @@ configuration changes.
 
 ## Documentation
 
-The root `mkdocs.yml` builds this directory as a standalone documentation site:
-
-```powershell
-python -m pip install mkdocs
-mkdocs serve
-mkdocs build --strict
-```
-
-The Astro learning site remains the production learner experience. MkDocs gives
-contributors a conventional documentation preview and strict navigation/link
-validation workflow.
+The Astro site renders this directory. Preview documentation changes with
+`npm run dev`; `validation/Test-Content.ps1` and `npm run validate:site` check
+local links.

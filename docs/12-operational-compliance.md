@@ -39,7 +39,10 @@ Brief the applicable provisions; carrying a PDF without implementing it is not c
 
 1. Protect life and eliminate continuing hazards.
 2. Preserve aircraft, batteries, logs, media, configuration, witness and damage evidence.
-3. Apply current §107.9 criteria and its 10-day deadline when qualifying.
+3. Apply current §107.9 criteria: serious injury (AIS level 3 or higher), any
+   loss of consciousness, or damage to property other than the sUAS whose repair
+   cost (or fair market value, if a total loss) exceeds $500. Report qualifying
+   accidents within 10 calendar days.
 4. Separately evaluate NTSB notification/reporting, waiver/authorization terms,
    workplace, hazardous materials, law enforcement, insurance, client and local duties.
 5. Record rationale even when the conclusion is “not reportable.”

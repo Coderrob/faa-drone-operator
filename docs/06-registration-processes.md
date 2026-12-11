@@ -42,13 +42,14 @@ or identification images in this repository.
 6. After testing, retain the AKTR. Verify the name, FTN/test data, score, and
    17-digit Knowledge Test Exam ID.
 
-Test facts from the ACS: 60 questions, two hours, 70% pass. A passing result is
+Test facts (PSI UAG Applicant Information Bulletin): 60 scored plus 5 unscored
+questions, 120 minutes, 70% pass. A passing result is
 usable for the application for 24 calendar months. A failed applicant waits 14
 calendar days before retesting.
 
 ## C. Apply for the Remote Pilot Certificate after passing UAG
 
-1. Wait up to 48 hours for the result to reach IACRA.
+1. Allow at least 48 hours for the result to reach IACRA; it can take longer.
 2. Sign in to IACRA and choose **Start New Application**.
 3. Select application type **Pilot**.
 4. Select certification **Remote Pilot**.
@@ -58,7 +59,8 @@ calendar days before retesting.
 7. Enter the 17-digit Knowledge Test Exam ID when prompted.
 8. Review, electronically sign, and submit.
 9. Monitor email and IACRA. After TSA security vetting, follow the instructions
-   to retrieve/print the temporary certificate.
+   to retrieve/print the temporary certificate. It is valid for 120 days; track
+   that date until the permanent certificate arrives.
 10. Verify the permanent card when it arrives. Correct discrepancies through
     the FAA process rather than creating another profile.
 
@@ -67,8 +69,9 @@ as remote PIC, ready to present to authorized persons under the rule.
 
 ## D. Part 61 training-course application
 
-Only use this path when holding a Part 61 pilot certificate and a flight review
-within the preceding 24 calendar months.
+Only use this path when holding a Part 61 pilot certificate other than a student
+pilot certificate and a flight review within the preceding 24 calendar months
+(§107.63(b)).
 
 1. Complete FAASTeam course **ALC-451** and retain its completion certificate.
 2. In IACRA start `Pilot → Remote Pilot`, choosing the training-course basis.
@@ -150,7 +153,8 @@ Registration does not prove the equipment is broadcasting correctly.
 
 ## Frequent registration failures
 
-- Creating PSI or DroneZone records before obtaining/matching the FTN.
+- Creating PSI test records before obtaining/matching the FTN. (DroneZone aircraft
+  registration is separate from IACRA and does not use the FTN.)
 - Using a nickname, omitted suffix, or changed name in only one system.
 - Confusing the FTN, exam ID, airman certificate number, aircraft registration
   number, and Remote ID serial number.

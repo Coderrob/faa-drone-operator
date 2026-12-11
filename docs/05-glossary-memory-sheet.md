@@ -7,7 +7,7 @@
 | Small UAS takeoff weight | Less than 55 lb, including attached/onboard items |
 | Certificate eligibility | 16 years old |
 | Knowledge-test eligibility | 14 years old |
-| UAG test | 60 questions; 2 hours; 70% pass |
+| UAG test | 60 scored + 5 unscored questions; 120 minutes; 70% pass |
 | Failed-test waiting period | 14 calendar days |
 | Passing AKTR application validity | 24 calendar months |
 | Recurrent training interval | Previous 24 calendar months |
